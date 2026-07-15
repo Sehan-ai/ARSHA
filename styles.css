@@ -1,0 +1,109 @@
+:root {
+  --main-color: #37517e;
+}
+
+.landing-section {
+  background-color: var(--main-color);
+  color: white;
+}
+
+.landing-section a {
+  color: white !important;
+}
+
+.dropdown-menu a {
+  color: black !important;
+}
+
+.image-animation {
+  animation: move 1s linear infinite alternate;
+}
+
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-7px);
+  }
+}
+
+.text-blue {
+  color: #37517e;
+}
+
+.gray {
+  width: 150px;
+  height: 1px;
+  background-color: rgb(186, 186, 186);
+  margin: auto;
+  position: relative;
+}
+
+.blue {
+  width: 40%;
+  height: 3px;
+  background-color: var(--bs-info);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.service-card {
+  transition: all 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card:hover h6 {
+  color: var(--bs-info);
+}
+
+.service-card h6 {
+  transition: all 0.3s;
+}
+
+.w-card:hover img {
+  scale: 1.1;
+}
+
+.w-card:hover .content {
+  transform: translateY(-10px);
+}
+
+.w-card img,
+.content {
+  transition: all 0.3s;
+}
+
+.w-card {
+  overflow: hidden;
+}
+
+.image-action {
+  background:
+    linear-gradient(rgba(55, 81, 126, 0.5), rgba(55, 81, 126, 0.3)),
+    url("https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp")
+      fixed;
+}
+
+.image-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  bottom: -15%;
+  transition: all 0.2s;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.image-hover:hover .overlay {
+  bottom: 0;
+}
